@@ -1,6 +1,7 @@
 import ProjectData from '../assets/data/project.json';
 import Arrow from '../../public/blackarrow.png';
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 
 
 
@@ -21,6 +22,8 @@ import { motion } from 'motion/react';
 import toast from 'react-hot-toast';
 
 export default function Work({WorkRef}) {
+
+    const Navigate = useNavigate();
 
     const [tagActive, setTagActive] = useState("All");
     
@@ -105,7 +108,7 @@ export default function Work({WorkRef}) {
                 </motion.div>
 
                 <div className='w-full flex mt-10 items-center justify-center'>
-                    <button className='floating-button font-[Valley] text-[12px] flex items-center justify-center gap-3 pl-3 pr-3 pt-1 pb-1 border border-[#000]/20 cursor-pointer transition duration-200'>All Project <img src={Arrow} className='w-2 rotate-90'/></button>
+                    <button onClick={() => Navigate("/projects")} className='floating-button font-[Valley] text-[12px] flex items-center justify-center gap-3 pl-3 pr-3 pt-1 pb-1 border border-[#000]/20 cursor-pointer transition duration-200'>All Project <img src={Arrow} className='w-2 rotate-90'/></button>
                 </div>
             </div>
         </div>
