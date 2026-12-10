@@ -9,7 +9,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home/>}></Route>
         <Route path="/projects" element={<Project/>}></Route>
-      </Routes>
+      </Routes> 
     </BrowserRouter>
   )
 }

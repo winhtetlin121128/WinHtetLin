@@ -50,7 +50,7 @@ export default function Home() {
 
 
       <div className='relative z-10'>
-        <Navbar 
+        <Navbar
         ScrollToSection = {ScrollToSection}
         HomeRef = {HomeRef}
         WorkRef = {WorkRef}
