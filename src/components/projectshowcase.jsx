@@ -5,6 +5,7 @@ import { motion } from 'motion/react';
 import Navbar from '../components/navbar.jsx';
 const Menutag = ["#All", "#Finished", "#Ongoing", "#Plan"];
 import WorkData from '../assets/data/work.json';
+import ImageData from '../assets/connector.js';
 
 
 export default function ProjectShowcase({ProjectShowcasehome}) {
@@ -46,11 +47,8 @@ export default function ProjectShowcase({ProjectShowcasehome}) {
                                         key={index} className='list-none w-full p-3'>
                                         
                                         <div 
-                                        initial={{ opacity: 0, y: 100 }}
-                                        whileInView={{ opacity: 1, y: 0 }}
-                                        viewport={{ once: true, amount: 1.5 }}
                                         className='flex justify-center mt-5'>
-                                            <img src={data.imgcover} className='w-200 rounded-lg border border-[#000000]/20 shadow-lg'/>
+                                            <img src={ImageData[data.imgcover]} className='w-200 rounded-lg border border-[#000000]/20 shadow-lg'/>
                                         </div>
                                         <div className='lg:pl-37 mt-5'>
                                             <header className='flex justify-between items-start w-full lg:w-200 pr-3'>
