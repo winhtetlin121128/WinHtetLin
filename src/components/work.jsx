@@ -74,10 +74,10 @@ export default function Work({WorkRef}) {
                 whileInView="visible"
                 animate="visible"
                 transition={{ delay: 0.7}}
-                className='flex flex-wrap w-full mt-20 h-[100%] gap-5 justify-center'>
+                className='flex flex-wrap w-full mt-20 h-[100%] gap-5 justify-center lg:justify-start'>
                     {
                         filterData.length > 0 ? (
-                            filterData.slice(0, 3).map((element, index) => {
+                            filterData.slice(0, 6).map((element, index) => {
                             return (
                                 <motion.li 
                                 variants={items}

@@ -29,11 +29,25 @@
 
     {
         "title" : "The Coffee Club",
-        "description" : "TThe Landing-Site for Free English Community. Website can visit for about The Coffee Club, Up to day news, Photo Gallery, Nextup Events, Register Forms. This website is non-profit but connected with Gradient for management.",
+        "description" : "The Landing-Site for Free English Community. Website can visit for about The Coffee Club, Up to day news, Photo Gallery, Nextup Events, Register Forms. This website is non-profit but connected with Gradient for management.",
         "size" : "S",
         "status" : "90%",
         "tech" : ["Next.js", "TailwindCss", "Motion", "TypeScript"],
         "img" : "/project/CoffeeClub.png",
+        "source" : "",
+        "public" : false,
+        "demo" : "",
+        "category" : ["Real Project", "Development", "Landing"],
+        "menu" : "Web"
+    },
+
+    {
+        "title" : "Invento",
+        "description" : "Gradient is a cloud base management tool with features such as manage to users, events, reviews, partners, AI work flow and attendend record with card system. Included ERP system for partners who collab with community. The software is paid version software.",
+        "size" : "M",
+        "status" : "90%",
+        "tech" : ["Next.js", "TailwindCss", "Motion", "TypeScript"],
+        "img" : "/project/Invento.png",
         "source" : "",
         "public" : false,
         "demo" : "",
@@ -47,7 +61,7 @@
         "size" : "S",
         "status" : "100%",
         "tech" : ["React", "TailwindCss", "Motion"],
-        "img" : "",
+        "img" : "/project/Portfolio.png",
         "source" : "",
         "public" : true,
         "demo" : "",
