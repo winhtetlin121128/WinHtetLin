@@ -1,5 +1,6 @@
 import ProjectData from '../assets/data/project.json';
 import Arrow from '../../public/blackarrow.png';
+import Box from '../../public/box.png';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
@@ -75,7 +76,8 @@ export default function Work({WorkRef}) {
                 transition={{ delay: 0.7}}
                 className='flex flex-wrap w-full mt-20 h-[100%] gap-5 justify-center'>
                     {
-                        filterData.slice(0, 3).map((element, index) => {
+                        filterData.length > 0 ? (
+                            filterData.slice(0, 3).map((element, index) => {
                             return (
                                 <motion.li 
                                 variants={items}
@@ -110,7 +112,16 @@ export default function Work({WorkRef}) {
                                     </div>
                                 </motion.li>
                             )
-                        })
+                        }) ) : (
+                            <motion.div 
+                            initial={{ opacity: 0, y: 100 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            className='h-full w-full flex flex-col items-center font-[Inter]'>
+                                <img src={Box} className='w-18'/>
+                                <span className='text-[15px] font-bold mt-10 text-[#000000]/80'>No Mobile Projects On Showcase.</span>
+                                <span className='text-[13px] text-[#000000]/80'>Check later</span>
+                            </motion.div>
+                        )
                     }
                 </motion.div>
 
