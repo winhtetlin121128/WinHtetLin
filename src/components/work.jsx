@@ -34,9 +34,9 @@ export default function Work({WorkRef}) {
     const handleLiveLink = (element) => {
         const Public = element.public;
         const Srouce = element.source;
-        const UIPlayground = import.meta.env.VITE_UIPLAYGROUND;
+        const MeeEain = import.meta.env.VITE_MEEEAIN;
         
-        Public === false ? toast.error("Not Public") : window.open(UIPlayground)
+        Public === false ? toast.error("Not Public") : window.open(MeeEain)
     }
 
     return (

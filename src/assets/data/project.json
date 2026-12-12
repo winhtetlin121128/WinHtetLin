@@ -13,13 +13,13 @@
     },
 
     {
-        "title" : "UI Playground",
-        "description" : "UI Playground is a frontend project for young learner and some developer who want to generate style with just touch, such as border-radius, shadow, color-hex and etc......",
+        "title" : "Mee Eain",
+        "description" : "Mee-Eain is a hackathon project of EdTech Students Hackathon. Included Learning Roadmap, Quiz, Learn by reading or watching, Explore internship and scholarship, keep streak and xp to buy digital products, realtime chatting and community, play fun games with friends, some features for introvert. Admin Role can manage to volunteer, users and system, Volunteer can learn, On Job Training and get certificate. The Project placed top 5 in hackathon without AI using and took over the other AI projects.",
         "size" : "S",
         "status" : "100%",
         "tech" : ["React", "TailwindCss"],
-        "img" : "/project/UIPlayground.png",
-        "source" : "import.meta.env.VITE_UIPLAYGROUND",
+        "img" : "/project/Meeeain.png",
+        "source" : "import.meta.env.VITE_MEEEAIN",
         "public" : true,
         "demo" : "",
         "category" : ["Case Study", "Development", "Web-App"]
