@@ -34,10 +34,8 @@ export default function Work({WorkRef}) {
 
     const handleLiveLink = (element) => {
         const Public = element.public;
-        const Srouce = element.source;
-        const MeeEain = import.meta.env.VITE_MEEEAIN;
-        
-        Public === false ? toast.error("Not Public") : window.open(MeeEain)
+
+        Public === false ? toast.error("Not Public") : window.open(element.source)
     }
 
     const filterData = ProjectData.filter((data) => {
