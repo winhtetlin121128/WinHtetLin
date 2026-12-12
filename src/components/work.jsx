@@ -39,6 +39,13 @@ export default function Work({WorkRef}) {
         Public === false ? toast.error("Not Public") : window.open(MeeEain)
     }
 
+    const filterData = ProjectData.filter((data) => {
+        if(tagActive === "All")
+            return true;
+        
+        return data.menu === tagActive.replace("#", "");
+    })
+
     return (
         <div ref={WorkRef} className='w-full h-[100%] flex justify-center items-center'>
             <div className='w-full lg:w-320 h-full pt-20 pb-20 p-3 border-b border-[#000]/20'>
@@ -53,7 +60,7 @@ export default function Work({WorkRef}) {
                         {
                             Tags.map((element, index) => {
                                 return (
-                                    <li onClick={() => handleTag(element)} key={index} className={`list-none pl-3 pr-3 pt-1 pb-1 border border-[#000]/20 text-[12px] cursor-pointer hover:bg-[#000]/60 hover:text-[#fff] transition duration-200 ${tagActive === element ? "bg-[#000] text-[#fff]" : 'bg-[#fff]'}`}>{element}</li>
+                                    <li onClick={() => handleTag(element)} key={index} className={`list-none pl-3 pr-3 pt-1 pb-1 border border-[#000]/20 text-[12px] cursor-pointer hover:bg-[#000]/60 hover:text-[#fff] select-none transition duration-200 ${tagActive === element ? "bg-[#000] text-[#fff]" : 'bg-[#fff]'}`}>{element}</li>
                                 )
                             })
                         }
@@ -64,11 +71,11 @@ export default function Work({WorkRef}) {
                 variants={container}
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: true, amount: 0.15 }}
+                animate="visible"
                 transition={{ delay: 0.7}}
                 className='flex flex-wrap w-full mt-20 h-[100%] gap-5 justify-center'>
                     {
-                        ProjectData.slice(0, 3).map((element, index) => {
+                        filterData.slice(0, 3).map((element, index) => {
                             return (
                                 <motion.li 
                                 variants={items}
@@ -108,7 +115,7 @@ export default function Work({WorkRef}) {
                 </motion.div>
 
                 <div className='w-full flex mt-10 items-center justify-center'>
-                    <button onClick={() => Navigate("/projects")} className='floating-button font-[Valley] text-[12px] flex items-center justify-center gap-3 pl-3 pr-3 pt-1 pb-1 border border-[#000]/20 cursor-pointer transition duration-200'>All Project <img src={Arrow} className='w-2 rotate-90'/></button>
+                    <button onClick={() => Navigate("/projects")} className='floating-button font-[Valley] text-[12px] flex items-center justify-center gap-3 pl-3 pr-3 pt-1 pb-1 border border-[#000]/20 cursor-pointer transition duration-200 select-none'>All Project <img src={Arrow} className='w-2 rotate-90'/></button>
                 </div>
             </div>
         </div>

@@ -37,7 +37,7 @@ export default function ProjectShowcase({ProjectShowcasehome}) {
                         {
                             Menutag.map((element, index) => {
                                 return (
-                                    <li onClick={() => setActive(element)} key={index} className={`font-[Valley] text-[14px] cursor-pointer text-[#000000]/60 pl-3 pr-3 h-full items-center flex transition duration-200 ${active === element ? "bg-[#000000]/70 text-[#ffffff]" : ""}`}>{element}</li>
+                                    <li onClick={() => setActive(element)} key={index} className={`font-[Valley] text-[14px] cursor-pointer text-[#000000]/60 pl-3 pr-3 h-full items-center flex transition duration-200 select-none ${active === element ? "bg-[#000000]/70 text-[#ffffff]" : ""}`}>{element}</li>
                                 )
                             })
                         }

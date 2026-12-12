@@ -9,7 +9,8 @@
         "source" : "",
         "public" : false,
         "demo" : "",
-        "category" : ["Real Project", "Development", "System"]
+        "category" : ["Real Project", "Development", "System"],
+        "menu" : "Web"
     },
 
     {
@@ -22,7 +23,8 @@
         "source" : "import.meta.env.VITE_MEEEAIN",
         "public" : true,
         "demo" : "",
-        "category" : ["Real Project", "Development", "Web-App"]
+        "category" : ["Real Project", "Development", "Web-App"],
+        "menu" : "Web"
     },
 
     {
@@ -35,7 +37,8 @@
         "source" : "",
         "public" : false,
         "demo" : "",
-        "category" : ["Real Project", "Development", "Landing"]
+        "category" : ["Real Project", "Development", "Landing"],
+        "menu" : "Web"
     },
 
     {
@@ -48,6 +51,7 @@
         "source" : "",
         "public" : true,
         "demo" : "",
-        "category" : ["Real Project", "Development", "Landing"]
+        "category" : ["Real Project", "Development", "Landing"],
+        "menu" : "Web"
     }
 ]

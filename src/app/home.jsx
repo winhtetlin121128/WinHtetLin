@@ -8,6 +8,7 @@ import ContactSession from '../components/contact.jsx';
 import FooterSession from '../components/footer.jsx';
 import DownloadModal from '../components/modal.jsx';
 import InteractiveDots from '../cursor.jsx';
+import ScrollProgress from '../components/scrollbar.jsx';
 
 import toast,{ Toaster } from 'react-hot-toast';
 
@@ -59,6 +60,7 @@ export default function Home() {
         ActivitiesRef = {ActivitiesRef}
         ContactRef = {ContactRef}
         />
+        <ScrollProgress />
         <HomeSession 
         ScrollToSection = {ScrollToSection}
         HomeRef = {HomeRef}
