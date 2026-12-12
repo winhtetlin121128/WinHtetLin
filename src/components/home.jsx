@@ -12,7 +12,7 @@ export default function Home({ScrollToSection, HomeRef, WorkRef}) {
     const LinkedinProfile = import.meta.env.VITE_LINKEDIN_URL;
 
     return (
-        <div ref={HomeRef} className="w-full h-[100vh] lg:h-200 flex justify-center items-start pt-30">
+        <div ref={HomeRef} className="w-full h-[100vh] lg:h-180 flex justify-center items-start">
             <div className='w-full lg:w-320 h-full flex flex-col md:flex-row lg:flex-row border-b border-[#000000]/20 p-3'>
                 <motion.div 
                 initial={{ opacity: 0, x: -100 }}
