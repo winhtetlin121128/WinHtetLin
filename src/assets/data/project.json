@@ -43,8 +43,7 @@
 
     {
         "title" : "Invento",
-        "description" : "Gradient is a cloud base management tool with features such as manage to users, events, reviews, partners, AI work flow and attendend record with card system. Included ERP system for partners who collab with community. The software is paid version software.",
-        "size" : "M",
+        "description" : "Invento is a cloud base Inventory Management + ERP tool for small to big business owner. it can help in daily processing of the shop, market and warehouse.",
         "status" : "90%",
         "tech" : ["Next.js", "TailwindCss", "Motion", "TypeScript"],
         "img" : "/project/Invento.png",
