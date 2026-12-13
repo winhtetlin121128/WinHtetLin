@@ -39,10 +39,11 @@ export default function Work({WorkRef}) {
     }
 
     const filterData = ProjectData.filter((data) => {
-        if(tagActive === "All")
-            return true;
-        
-        return data.menu === tagActive.replace("#", "");
+        if (tagActive === "All") return true;
+
+        return data.menu.some((element) => 
+            element === tagActive
+        );
     })
 
     return (

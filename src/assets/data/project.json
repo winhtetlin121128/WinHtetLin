@@ -10,7 +10,7 @@
         "public" : false,
         "demo" : "",
         "category" : ["Real Project", "Development", "System"],
-        "menu" : "Web"
+        "menu" : ["Web"]
     },
 
     {
@@ -24,7 +24,7 @@
         "public" : true,
         "demo" : "",
         "category" : ["Real Project", "Development", "Web-App"],
-        "menu" : "Web"
+        "menu" : ["Web"]
     },
 
     {
@@ -38,7 +38,7 @@
         "public" : false,
         "demo" : "",
         "category" : ["Real Project", "Development", "Landing"],
-        "menu" : "Web"
+        "menu" : ["Web"]
     },
 
     {
@@ -51,7 +51,7 @@
         "public" : false,
         "demo" : "",
         "category" : ["Real Project", "Development", "Landing"],
-        "menu" : "Web"
+        "menu" : ["Web"]
     },
 
     {
@@ -65,6 +65,6 @@
         "public" : true,
         "demo" : "",
         "category" : ["Real Project", "Development", "Landing"],
-        "menu" : "Web"
+        "menu" : ["Web"]
     }
 ]

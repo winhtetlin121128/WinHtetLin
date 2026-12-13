@@ -25,13 +25,52 @@ export default function Navbar({ScrollToSection, HomeRef, WorkRef, ExperienceRef
     useEffect(() => {
         const handleScroll = () => {
             setScrolled(window.scrollY > 80);
-        }
-        window.addEventListener("scroll", handleScroll)
+        };
+
+        // Check initial scroll position
+        handleScroll();
+
+        window.addEventListener("scroll", handleScroll);
 
         return () => {
-            window.removeEventListener("scroll", handleScroll)
-        }
+            window.removeEventListener("scroll", handleScroll);
+        };
     })
+
+    useEffect(() => {
+
+        const sections = [
+            { name: "Home", ref: HomeRef },
+            { name: "Work", ref: WorkRef },
+            { name: "Experience", ref: ExperienceRef },
+            { name: "About", ref: AboutRef },
+            { name: "Activities", ref: ActivitiesRef },
+        ];
+
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        setActive(entry.target.dataset.section);
+                    }
+                });
+            },
+            {
+                root: null,
+                threshold: 0,
+                rootMargin: "-25% 0px -65% 0px"
+            }
+        );
+
+        sections.forEach(({ name, ref }) => {
+            if (ref.current) {
+                ref.current.dataset.section = name;
+                observer.observe(ref.current);
+            }
+        });
+
+        return () => observer.disconnect();
+    }, [HomeRef, WorkRef, ExperienceRef, AboutRef, ActivitiesRef]);
 
     const handleMenuTag = (element) => {
         setActive(element)
