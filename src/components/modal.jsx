@@ -5,7 +5,7 @@ const WORDS = [
   { text: "Hello", lang: "English" },
   { text: "Xin chào", lang: "Vietnam" },
   { text: "Hola", lang: "Spanish" },
-  { text: "Ciao", lang: "Italian" },
+  { text: "สวัสดี", lang: "Thai" },
   { text: "မင်္ဂလာပါ", lang: "Burmese" },
   { text: "नमस्ते", lang: "Hindi" },
   { text: "こんにちは", lang: "Japanese" },
