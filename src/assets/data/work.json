@@ -5,6 +5,7 @@
         "process" : "Finished",
         "description" : "Mee-Eain is a hackathon project of EdTech Students Hackathon. Included Learning Roadmap, Quiz, Learn by reading or watching, Explore internship and scholarship, keep streak and xp to buy digital products, realtime chatting and community, play fun games with friends, some features for introvert. Admin Role can manage to volunteer, users and system, Volunteer can learn, On Job Training and get certificate. The Project placed top 5 in hackathon without AI using and took over the other AI projects.",
         "demolink" : "https://meeeain-codebyte.vercel.app",
+        "public" : true,
         "imgcover" : "MeeEain",
         "member" : "Collabration"
     },
@@ -15,6 +16,7 @@
         "process" : "Ongoing",
         "description" : "Gradient is a cloud base management tool with features such as manage to users, events, reviews, partners, AI work flow and attendend record with card system. Included ERP system for partners who collab with community. The software is paid version software.",
         "demolink" : "https://gradient.com",
+        "public" :  "false",
         "imgcover" : "Gradient",
         "member" : "Collabration"
     },
@@ -25,6 +27,7 @@
         "process" : "Finished",
         "description" : "Lumen is a software house startup company with beginner developer from Vietnam and Myanmar. Just landing page with a few features.",
         "demolink" : "https://lumen-solution.vercel.app",
+        "public" : true,
         "imgcover" : "LumenSolution",
         "member" : "Solo"
     },
@@ -35,6 +38,7 @@
         "process" : "Finished",
         "description" : "The Landing-Site for Free English Community. Website can visit for about The Coffee Club, Up to day news, Photo Gallery, Nextup Events, Register Forms. This website is non-profit but connected with Gradient for management.",
         "demolink" : "https://thecoffeeclub.com.mm",
+        "public" : false,
         "imgcover" : "TheCoffeeClub",
         "member" : "Solo"
     },
@@ -44,7 +48,8 @@
         "type" : "ERP + Inventory Management",
         "process" : "Ongoing",
         "description" : "Invento is a cloud base Inventory Management + ERP tool for small to big business owner. it can help in daily processing of the shop, market and warehouse.",
-        "demolink" : "https://thecoffeeclub.com.mm",
+        "demolink" : "",
+        "public" : false,
         "imgcover" : "Invento",
         "member" : "Collabration" 
     },
@@ -54,7 +59,8 @@
         "type" : "Portfolio",
         "process" : "Finished",
         "description" : "My Portfolio website site for project showcase, skills, services, reviews and contact for work. I'm sharing the easiest way to fix the bugs and how to handle an error. Most of the time students and learner use mailbox for connect me and direct message for their school projects and erros. If you want to my performance you can checkout out the reviews of me.",
-        "demolink" : "https:win-htet-lin.vercel.app",
+        "demolink" : "https://win-htet-lin.vercel.app",
+        "public" : true,
         "imgcover" : "Portfolio",
         "member" : "Solo"
     },
@@ -64,7 +70,8 @@
         "type" : "NASA Challenge",
         "process" : "Finished",
         "description" : "The Silent Legacy is a project of Space Apps Challenge Hackathon by Nasa. First of all, we choosed the survial guide map project but we were in some casese. So we choosed the title called 'Abandoned but not Forgotten' and created a story line game in 2.5D pixel art style for studying and visting. I recommend to play the game.",
-        "demolink" : "https://the-silent-legacy.vercel.app",
+        "demolink" : "https://silent-legacy-orbit-live.vercel.app/",
+        "public" : true,
         "imgcover" : "TheSilentLegacy",
         "member" : "Collabration"
     }
