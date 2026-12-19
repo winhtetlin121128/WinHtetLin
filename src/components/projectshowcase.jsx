@@ -1,88 +1,142 @@
 
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { motion } from 'motion/react';
 import Navbar from '../components/navbar.jsx';
-const Menutag = ["#All", "#Finished", "#Ongoing", "#Plan"];
 import WorkData from '../assets/data/work.json';
 import ImageData from '../assets/connector.js';
 
+const Menutag = ["#All", "#Finished", "#Ongoing", "#Plan"];
 
-export default function ProjectShowcase({ProjectShowcasehome}) {
-
+export default function ProjectShowcase({ ProjectShowcasehome }) {
     const [active, setActive] = useState("#All");
-    const Navigate = useNavigate();
+    const navigate = useNavigate();
 
     const filterData = WorkData.filter((data) => {
-        if(active === "#All") 
-            return true;
-
+        if (active === "#All") return true;
         return data.process === active.replace("#", "");
-    })
+    });
 
     return (
-        <div className='w-full h-full flex flex-col items-center'>
-            {/* <nav className='w-full h-25 flex justify-center sticky z-50 top-0'>
-                <Navbar />
-            </nav> */}
-            <div ref={ProjectShowcasehome} className='w-full lg:w-320 p-3 pb-30 pt-20'>
-                <header className='w-full lg:w-320 lg:pl-30'>
-                    <span onClick={() => Navigate("/")} className='font-[Inter] text-[#000000]/60 text-[15px] cursor-pointer hover:text-[#000000]/100'>back to home</span>
-                    <h3 className='font-[Inter] font-bold text-[20px] lg:text-[30px] mt-5 text-[#000000]/70'>Projects</h3>
-                    <p className='font-[Valley] text-[#000000]/60 text-[13px] lg:text-[15px] w-120'>Real things I've shipped, and a few things I built just because the problem wouldn't leave me alone.</p>
+        <main className="w-full min-h-screen flex flex-col items-center overflow-hidden">
+
+            <section
+                ref={ProjectShowcasehome}
+                className="w-full max-w-[1280px] px-4 sm:px-6 lg:px-10 pt-16 sm:pt-20 pb-24"
+            >
+
+                {/* Header */}
+                <header className="w-full max-w-4xl mx-auto">
+                    <button
+                        onClick={() => navigate("/")}
+                        className="font-[Inter] text-[#000000]/60 text-sm cursor-pointer hover:text-black transition"
+                    >
+                        ← Back to home
+                    </button>
+
+                    <h1 className="font-[Inter] font-bold text-2xl sm:text-3xl mt-5 text-[#000000]/70">
+                        Projects
+                    </h1>
+
+                    <p className="font-[Valley] text-[#000000]/60 text-sm sm:text-base mt-2 max-w-xl leading-relaxed">
+                        Real things I've shipped, and a few things I built just because the problem wouldn't leave me alone.
+                    </p>
                 </header>
 
-                <div className='border-t border-b border-dashed h-8 mt-30 border-[#000000]/20'>
-                    <ul className='flex ml-30 h-full items-center gap-1'>
-                        {
-                            Menutag.map((element, index) => {
-                                return (
-                                    <li onClick={() => setActive(element)} key={index} className={`font-[Valley] text-[14px] cursor-pointer text-[#000000]/60 pl-3 pr-3 h-full items-center flex transition duration-200 select-none ${active === element ? "bg-[#000000]/70 text-[#ffffff]" : ""}`}>{element}</li>
-                                )
-                            })
-                        }
+                {/* Filter navigation */}
+                <div className="border-t border-b border-dashed h-10 mt-16 sm:mt-24 border-[#000000]/20 overflow-x-auto">
+                    <ul className="flex h-full items-center justify-center sm:justify-start sm:pl-8 lg:pl-20 gap-1 min-w-max">
+                        {Menutag.map((element) => (
+                            <li
+                                onClick={() => setActive(element)}
+                                key={element}
+                                className={`font-[Valley] text-sm cursor-pointer px-4 h-full flex items-center justify-center transition duration-200 select-none whitespace-nowrap ${
+                                    active === element
+                                        ? "bg-[#000000]/70 text-white"
+                                        : "text-[#000000]/60 hover:bg-black/5"
+                                }`}
+                            >
+                                {element}
+                            </li>
+                        ))}
                     </ul>
                 </div>
-                <div className='flex justify-center'>
-                    <div className='border-r border-dashed w-15 border-[#000000]/20 -mt-25'></div>
-                    {/* Work Data */}
-                    <div className='w-full lg:w-284 pt-10 flex flex-col gap-20 pb-50 -ml-10 -mr-10'>
-                        {
-                            filterData.map((data, index) => {
-                                return (
-                                    <li
-                                    key={index} className='list-none w-full p-3 border-b border-[#000000]/20 border-dashed pb-20'>
-                                        
-                                        <div className='lg:pl-40 mt-5'>
-                                            <header className='flex justify-between items-start w-full lg:w-200 pr-3'>
-                                                <div>
-                                                    <h3 className='font-[Inter] text-[#000000]/90 font-bold text-[25px]'>{data.title}</h3>
-                                                </div>
-                                                <span className='font-[Inter] text-[13px] text-[#000000]/60 font-bold'>{data.member}</span>
-                                            </header>
-                                            <p className='text-[13px] font-[Inter] mt-3 text-[#000000]/60 lg:w-200 leading-7'>{data.description}</p>
-                                        </div>
 
-                                        <div 
-                                        className='flex justify-center mt-5 relative'>
-                                            <img src={ImageData[data.imgcover]} className='w-200 rounded-lg border border-[#000000]/20 shadow-lg cursor-pointer hover:scale-[1.01] shadow-lg/30 transition duration-200'/>
+                {/* Project list with side borders */}
+                <div className="flex justify-center relative">
 
-                                        </div>
-                                        
+                    {/* Left dashed border */}
+                    <div className="hidden sm:block w-8 lg:w-14 shrink-0 border-r border-dashed border-[#000000]/20" />
 
-                                        <div className='lg:pl-40 mt-10 w-full lg:w-235 font-[Inter] text-[13px] text-[#000000]/80 flex justify-between items-center'>
-                                            <button className='bg-[#000000] pl-3 pr-3 pt-1 pb-1 rounded-md text-[#ffffff] font-[Inter] text-[13px] cursor-pointer'>Preview</button>
-                                        </div>
-                                        
-                                    </li>
-                                )
-                            })
-                        }
+                    {/* Project content */}
+                    <div className="w-full max-w-5xl px-2 sm:px-6 lg:px-12 pt-10 sm:pt-14 flex flex-col gap-14 sm:gap-20 pb-20">
+
+                        {filterData.map((data) => (
+                            <article
+                                key={data.title}
+                                className="list-none w-full border-b border-dashed border-[#000000]/20 pb-12 sm:pb-16"
+                            >
+
+                                {/* Project information */}
+                                <div className="w-full max-w-4xl mx-auto mt-2 sm:mt-5">
+
+                                    <header className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+
+                                        <h2 className="font-[Inter] text-black/90 font-bold text-xl sm:text-2xl">
+                                            {data.title}
+                                        </h2>
+
+                                        <span className="font-[Inter] text-xs sm:text-[13px] text-[#000000]/60 font-bold">
+                                            {data.member}
+                                        </span>
+
+                                    </header>
+
+                                    <p className="text-xs sm:text-[13px] font-[Inter] mt-3 text-[#000000]/60 leading-6 sm:leading-7">
+                                        {data.description}
+                                    </p>
+
+                                </div>
+
+                                {/* Project image */}
+                                <div className="w-full max-w-4xl mx-auto mt-6 sm:mt-8">
+                                    <img
+                                        src={ImageData[data.imgcover]}
+                                        alt={`${data.title} project preview`}
+                                        loading="lazy"
+                                        className="block w-full h-auto rounded-lg border border-[#000000]/20 shadow-lg shadow-black/10 object-cover transition duration-300 hover:scale-[1.01]"
+                                    />
+                                </div>
+
+                                {/* Preview button */}
+                                <div className="w-full max-w-4xl mx-auto mt-6 flex justify-start sm:justify-end">
+                                    <button
+                                        type="button"
+                                        className="bg-black px-4 py-2 rounded-md text-white font-[Inter] text-xs sm:text-[13px] cursor-pointer hover:bg-black/80 transition duration-200"
+                                    >
+                                        Preview ↗
+                                    </button>
+                                </div>
+
+                            </article>
+                        ))}
+
+                        {filterData.length === 0 && (
+                            <p className="text-center text-sm text-black/50 py-16">
+                                No projects found.
+                            </p>
+                        )}
+
                     </div>
-                    <div className='border-l border-dashed w-15 border-[#000000]/20 -mt-25'></div>
+
+                    {/* Right dashed border */}
+                    <div className="hidden sm:block w-8 lg:w-14 shrink-0 border-l border-dashed border-[#000000]/20" />
+
                 </div>
-                <div className='border-t border-b border-dashed h-8  border-[#000000]/20 -mt-30'></div>
-            </div>
-        </div>
-    )
+
+                {/* Bottom border */}
+                <div className="border-t border-b border-dashed h-8 border-[#000000]/20" />
+
+            </section>
+        </main>
+    );
 }

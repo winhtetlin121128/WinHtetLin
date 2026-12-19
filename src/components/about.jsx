@@ -76,7 +76,7 @@ export default function AboutPage({AboutRef}) {
                 <div className="w-full flex flex-wrap items-start justify-center pl-3 pr-3">
                     <section className="w-[100%] lg:w-[40%] h-full">
                         <div className='w-full flex justify-center mt-20'>
-                            <div style={{backgroundImage: `url(${MiProfile})`}} className={`border-2 border-[#000]/20 h-50 w-50 rounded-3xl bg-cover bg-center`}></div>
+                            <div style={{backgroundImage: `url(${MiProfile})`}} className={`border-5 border-blue-100 h-50 w-50 rounded-3xl bg-cover bg-top`}></div>
                         </div>
                     </section>
 
