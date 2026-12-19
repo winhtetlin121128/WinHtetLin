@@ -130,7 +130,7 @@ export default function AboutPage({AboutRef}) {
                     viewport={{ once: true, amount: 0.15 }}
                     className='mt-10 flex flex-col lg:flex-row items-start'>
                         <h3 className='text-[15px] font-[Valley] pt-1 pb-1 w-50'>Languages</h3>
-                        <ul className='mt-3 flex flex-wrap gap-2'>
+                        <ul className='mt-3 flex flex-wrap gap-2 -ml-2'>
                             {
                                 Languages.map((element, index) => {
                                     return (
