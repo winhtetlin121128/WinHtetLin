@@ -65,7 +65,7 @@ export default function ProjectShowcase({ProjectShowcasehome}) {
 
                                         <div 
                                         className='flex justify-center mt-5 relative'>
-                                            <img onClick={() => Navigate(`/projects/${encodeURIComponent(data.imgcover)}`)} src={ImageData[data.imgcover]} className='w-200 rounded-lg border border-[#000000]/20 shadow-lg cursor-pointer hover:scale-[1.01] shadow-lg/30 transition duration-200'/>
+                                            <img src={ImageData[data.imgcover]} className='w-200 rounded-lg border border-[#000000]/20 shadow-lg cursor-pointer hover:scale-[1.01] shadow-lg/30 transition duration-200'/>
 
                                         </div>
                                         

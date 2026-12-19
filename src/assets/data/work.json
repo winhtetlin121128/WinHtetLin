@@ -20,6 +20,16 @@
     },
 
     {
+        "title" : "Lumen Solution",
+        "type: " : "Landing Page",
+        "process" : "Finished",
+        "description" : "Lumen is a software house startup company with beginner developer from Vietnam and Myanmar. Just landing page with a few features.",
+        "demolink" : "https://lumen-solution.vercel.app",
+        "imgcover" : "LumenSolution",
+        "member" : "Solo"
+    },
+
+    {
         "title" : "The Coffee Club",
         "type" : "Landing Site",
         "process" : "Finished",

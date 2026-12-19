@@ -1,0 +1,46 @@
+[
+    {
+        "title" : "Nasa Space Apps Challenge",
+        "type" : "Inperson",
+        "rank" : "Unknown",
+        "project" : "The Silent Legacy",
+        "projecttype" : "story game",
+        "og" : ["Nasa", "MSA", "MST", "UIT"],
+        "start" : "Nov 14",
+        "end" : "Nov 15",
+        "members" : 6,
+        "role" : "Frontend",
+        "description" : "",
+        "location" : "@UIT, Yangon, Myanmar"
+    },
+
+    {
+        "title" : "Ed Tech Student Hackathon",
+        "type" : "Inperson",
+        "rank" : "Top 5",
+        "project" : "Mee-Eain",
+        "projecttype" : "Fully Learning Platform",
+        "og" : ["The Ants", "Next Gen Impact", "Hintar School", "Guarantee International College"],
+        "start" : "Nov 30",
+        "end" : "Dec 6",
+        "members" : 5,
+        "role" : "Full-Stack",
+        "description" : "",
+        "location" : "Hintar School, Yangon, Myanmar"
+    },
+
+    {
+        "title" : "Mini Appcube Development by KBZ",
+        "type" : "Inperson",
+        "rank" : "Coming Soon",
+        "project" : "Coming Soon",
+        "projecttype" : "Mini App",
+        "og" : ["KBZ", "Huawei"],
+        "start" : "Dec 14",
+        "end" : "Ending Soon",
+        "members" : "Unknown",
+        "role" : "Full-Stack",
+        "description" : "",
+        "location" : "KBZ Head Office, Yangon, Myanmar"
+    }
+]
