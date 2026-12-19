@@ -31,6 +31,9 @@ export default function Activities({ActivitiesRef}) {
                 </div>
             </div>
 
+            <div className="absolute w-full h-full backdrop-blur-3xl flex justify-center items-center">
+                <h3 className="font-[Recursive] font-bold text-[#000000]/60 text-[20px]">On maintenance</h3>
+            </div>
         </div>
     )
 }
