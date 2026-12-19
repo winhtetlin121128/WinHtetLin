@@ -55,6 +55,20 @@
     },
 
     {
+        "title" : "Lumen Solution",
+        "description" : "Lumen is a software house startup company with beginner developer from Vietnam and Myanmar. Just landing page with a few features.",
+        "size" : "S",
+        "status" : "100%",
+        "tech" : ["React", "TailwindCss", "Motion", "Vercel"],
+        "img" : "/project/lumen.jpeg",
+        "source" : "https://lumen-solution.vercel.app",
+        "public" : true,
+        "demo" : "",
+        "category" : ["Real Project", "Development", "Landing"],
+        "menu" : ["Web"]
+    },
+
+    {
         "title" : "Portfolio",
         "description" : "Portfolio is a front-end only profile website, for give and take information, sharing about me and selected projects.",
         "size" : "S",
