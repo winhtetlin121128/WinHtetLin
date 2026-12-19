@@ -43,7 +43,7 @@ export default function ProjectShowcase({ ProjectShowcasehome }) {
                 </header>
 
                 {/* Filter navigation */}
-                <div className="border-t border-b border-dashed h-10 mt-16 sm:mt-24 border-[#000000]/20 overflow-x-auto">
+                <div className="border-t border-b border-dashed h-10 mt-16 sm:mt-24 border-[#000000]/20 overflow-x-auto pl-3">
                     <ul className="flex h-full items-center justify-center sm:justify-start sm:pl-8 lg:pl-20 gap-1 min-w-max">
                         {Menutag.map((element) => (
                             <li
@@ -65,7 +65,7 @@ export default function ProjectShowcase({ ProjectShowcasehome }) {
                 <div className="flex justify-center relative">
 
                     {/* Left dashed border */}
-                    <div className="hidden sm:block w-8 lg:w-14 shrink-0 border-r border-dashed border-[#000000]/20" />
+                    <div className="hidden sm:block w-8 lg:w-14 shrink-0 border-r border-dashed border-[#000000]/20 -mt-30" />
 
                     {/* Project content */}
                     <div className="w-full max-w-5xl px-2 sm:px-6 lg:px-12 pt-10 sm:pt-14 flex flex-col gap-14 sm:gap-20 pb-20">
@@ -129,12 +129,12 @@ export default function ProjectShowcase({ ProjectShowcasehome }) {
                     </div>
 
                     {/* Right dashed border */}
-                    <div className="hidden sm:block w-8 lg:w-14 shrink-0 border-l border-dashed border-[#000000]/20" />
+                    <div className="hidden sm:block w-8 lg:w-14 shrink-0 border-l border-dashed border-[#000000]/20 -mt-30" />
 
                 </div>
 
                 {/* Bottom border */}
-                <div className="border-t border-b border-dashed h-8 border-[#000000]/20" />
+                <div className="border-t border-b border-dashed h-8 border-[#000000]/20 -mt-28" />
 
             </section>
         </main>
