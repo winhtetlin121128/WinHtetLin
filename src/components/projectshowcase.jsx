@@ -4,15 +4,18 @@ import { useNavigate } from 'react-router-dom';
 import Navbar from '../components/navbar.jsx';
 import WorkData from '../assets/data/work.json';
 import ImageData from '../assets/connector.js';
-import toast from 'react-hot-toast';
 
-import { toast } from 'react-hot-toast'
+import toast from 'react-hot-toast'
 
 const Menutag = ["#All", "#Finished", "#Ongoing", "#Plan"];
 
 export default function ProjectShowcase({ ProjectShowcasehome }) {
     const [active, setActive] = useState("#All");
     const navigate = useNavigate();
+
+    const handleToast = () => {
+        toast.error("Not Public")
+    }
 
     const filterData = WorkData.filter((data) => {
         if (active === "#All") return true;
@@ -114,7 +117,7 @@ export default function ProjectShowcase({ ProjectShowcasehome }) {
                                 {/* Preview button */}
                                 <div className="w-full max-w-4xl mx-auto mt-6 flex justify-start sm:justify-end">
                                     <button
-                                        onClick={() => data.public === true ? window.open(data.demolink) : toast.error('Not public')}
+                                        onClick={() => data.public === true ? window.open(data.demolink) : toast.error("Not Public")}
                                         type="button"
                                         className="bg-black px-4 py-2 rounded-md text-white font-[Inter] text-xs sm:text-[13px] cursor-pointer hover:bg-black/80 transition duration-200"
                                     >

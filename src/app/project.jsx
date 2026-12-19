@@ -1,6 +1,8 @@
 import ProjectShowcase from "../components/projectshowcase";
 import { useRef } from 'react';
 
+import { Toaster } from 'react-hot-toast'
+
 export default function Project({}) {
 
     const ScrollToSection = (ref) => {
@@ -13,8 +15,11 @@ export default function Project({}) {
     const ProjectShowcasehome = useRef(null);
 
     return (
-        <ProjectShowcase 
-        ScrollToSection = {ProjectShowcasehome}
-        />
+        <>
+            <ProjectShowcase 
+            ScrollToSection = {ProjectShowcasehome}
+            />
+            <Toaster />
+        </>
     )
 }
